@@ -1,0 +1,24 @@
+---
+name: shopify-theme-edit
+description: Make scoped Shopify Liquid theme edits for specific templates, sections, headers, product layouts, sliders, or responsive behavior.
+---
+
+# Shopify Theme Edit
+
+Resolve the store, local theme copy, and affected page or template before editing. Distinguish a request to inspect or compare the live view from a request to change code. When a workspace has live and development copies, follow the user's named target and verify the folder before editing.
+
+- Trace template JSON to the active section, snippets, and assets. Check which other templates use shared code. Keep page-specific behavior scoped to the requested template, section instance, or existing component hook.
+- For responsive regressions, compare affected and reference pages at a real mobile viewport. For headers, check initial, scrolled, and menu-open states if relevant. Inspect the active style and scroll logic before adjusting CSS.
+- For image cropping, compare source and container ratios at mobile, desktop and wide viewport sizes. Check viewport caps, fixed heights, object-fit and positioning overrides. Prefer existing adaptive height settings and verify that shared section styles respect them on the target template. When height must stay fixed, preserve the existing height settings and check how leftover space is filled with contain. Re-read generated JSON after editor sync.
+- For sliders and video, reuse the theme's current component and verify relevant touch, drag, and playback controls. Scope selectors and initialization to each section instance. Account for section reloads in the theme editor if the component initializes through JavaScript.
+- Check the diff and validate the changed path and a relevant unaffected template. Report which checks ran locally and which ran in a storefront preview.
+- End with the exact theme-relative files needed to deploy. Treat publishing and remote theme changes as separately authorized actions.
+
+
+## Reference-led storefront design
+
+Translate a reference into the customer decision, visual hierarchy and interaction states. Preserve the store's typography, colors, radii and photography. Apply later user corrections over the original reference. Keep approved details intact during focused edits.
+
+For Ikahi offers, start with a compact benefit headline and a short sentence explaining what to add. Compare the current choice and offer in two aligned, fully tappable cards. Keep quantities, prices and actions on matching baselines. Give the offer one strong red action and the single-item path a clear secondary action. Use a savings line only when it adds information. Avoid duplicate labels, repeated prices and redundant confirmation screens.
+
+Prefer compact centered desktop dialogs and content-sized mobile sheets unless the user requests inline placement. Keep checkout visible while cart items scroll. In a fragrance picker, show segmented progress, allow repeated picks in one opening and place a circular remove icon on the photo border with a generous tap target.

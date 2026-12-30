@@ -1,0 +1,13 @@
+interface:
+  display_name: "Shopify QC"
+  short_description: "Audit Shopify storefronts and purchase flows"
+  default_prompt: "Use $shopify-qc to audit this Shopify storefront and report reproducible findings and coverage."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+    - "chatgpt"
+    - "codex"
+    - "api"
+    - "atlas"
+  allow_implicit_invocation: true
