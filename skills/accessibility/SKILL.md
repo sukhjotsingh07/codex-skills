@@ -197,7 +197,7 @@ element.addEventListener('keydown', (e) => {
 });
 ```
 
-**No keyboard traps.** Users must be able to Tab into and out of every component. Use the [modal focus trap pattern](references/A11Y-PATTERNS.md#modal-focus-trap) for dialogs—the native `<dialog>` element handles this automatically.
+**No keyboard traps.** Verify users can leave ordinary controls by keyboard. For a [modal dialog](references/A11Y-PATTERNS.md#modal-focus-trap), keep background controls unreachable while open and verify keyboard dismissal and focus return.
 
 ### Focus visible (2.4.7)
 
@@ -211,7 +211,7 @@ element.addEventListener('keydown', (e) => {
 }
 
 :focus-visible {
-  outline: 2px solid currentColor; /* inherits text color → already contrast-checked */
+  outline: 2px solid currentColor; /* check contrast against the surrounding surface */
   outline-offset: 2px;
 }
 

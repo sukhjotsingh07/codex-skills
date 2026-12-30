@@ -6,36 +6,25 @@ Practical, copy-paste-ready patterns for common accessibility requirements. Each
 
 ## Modal focus trap
 
-Trap keyboard focus inside a modal dialog so Tab/Shift+Tab cycle through its focusable elements and Escape closes it.
+Open a [native dialog](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog) with `showModal()` for modal behavior. Give each instance unique IDs. This example assumes the opener remains mounted.
 
-```javascript
-function openModal(modal) {
-  const focusableElements = modal.querySelectorAll(
-    'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
-  );
-  const firstElement = focusableElements[0];
-  const lastElement = focusableElements[focusableElements.length - 1];
-
-  modal.addEventListener('keydown', (e) => {
-    if (e.key === 'Tab') {
-      if (e.shiftKey && document.activeElement === firstElement) {
-        e.preventDefault();
-        lastElement.focus();
-      } else if (!e.shiftKey && document.activeElement === lastElement) {
-        e.preventDefault();
-        firstElement.focus();
-      }
-    }
-    if (e.key === 'Escape') {
-      closeModal();
-    }
-  });
-
-  firstElement.focus();
-}
+```html
+<button type="button" id="details-trigger">View details</button>
+<dialog id="details-panel" aria-labelledby="details-title">
+  <h2 id="details-title">Details</h2>
+  <button type="button" autofocus>Close</button>
+</dialog>
+<script>
+  {
+    const trigger = document.getElementById('details-trigger');
+    const panel = document.getElementById('details-panel');
+    trigger.addEventListener('click', () => panel.showModal());
+    panel.querySelector('button').addEventListener('click', () => panel.close());
+  }
+</script>
 ```
 
-The native `<dialog>` element handles focus trapping automatically—prefer it when browser support allows.
+Open twice. Test Tab and Shift+Tab after controls change, Escape on the first run and the close button on the second. Check that focus returns to the opener or a logical successor if it was removed. Keep nonmodal panels keyboard-accessible without trapping focus.
 
 ---
 

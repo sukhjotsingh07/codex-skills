@@ -1,6 +1,6 @@
 ---
 name: storefront-banner-edit
-description: Edit offer text in supplied storefront banners or promotional images while preserving original dimensions and typography across mobile and desktop versions.
+description: Edit offer text in supplied storefront banners or promotional images while preserving original dimensions and typography across mobile and desktop versions. For a screenshot of live text or an animated component in a Shopify theme, use shopify-theme-edit.
 ---
 
 # Storefront banner edits

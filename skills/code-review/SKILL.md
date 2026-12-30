@@ -8,7 +8,7 @@ license: MIT
 
 Resolve the requested base and head to commits. For branch comparisons check the merge base. For local work include staged, unstaged and relevant new files. State any scope gaps.
 
-First trace the changed behavior against the request and affected callers. Then compare with applicable project instructions and test conventions. Separate documented constraints from stylistic preferences. If a spec is missing, avoid treating assumptions as requirements.
+Trace the changed behavior against the request and affected callers. Compare the same trigger on the base revision when attribution is unclear. Separate pre-existing defects from regressions and identify any new path that exposes an older bug. Then compare with applicable project instructions and test conventions. Separate documented constraints from stylistic preferences. If a spec is missing, avoid treating assumptions as requirements.
 
 Report actionable issues by impact with file and line, triggering input, observable consequence and suggested regression test. Consolidate symptoms with the same cause. If none are confirmed, say what remains untested. Keep reviews read-only unless edits or posting were requested.
 

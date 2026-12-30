@@ -22,7 +22,7 @@ When a runnable URL is available, read [the performance measurement workflow](re
 1. Check page-level CrUX p75 data, with a clearly labeled origin fallback when page data is unavailable.
 2. Record a browser performance trace under stated conditions. With Chrome DevTools MCP, trace summaries can include CrUX alongside the observed lab metrics.
 3. Analyze only the insights associated with the failing metric, then inspect the implicated code and resources.
-4. Re-run equivalent lab measurements after the fix. Do not claim an immediate field improvement; CrUX and first-party RUM need new user visits.
+4. Repeat the same route and interaction with matching device, throttling and cache state. Keep cold and warm runs separate. Report variation across runs when it could explain the apparent gain. Do not claim an immediate field improvement; CrUX and first-party RUM need new user visits.
 
 If only source code is available, identify likely causes but do not claim that LCP, INP, or CLS is failing without runtime evidence.
 
@@ -34,7 +34,7 @@ If only source code is available, identify likely causes but do not claim that L
 | **INP** | Interactivity | ≤ 200ms | 200ms – 500ms | > 500ms |
 | **CLS** | Visual Stability | ≤ 0.1 | 0.1 – 0.25 | > 0.25 |
 
-Google measures at the **75th percentile** — 75% of page visits must meet "Good" thresholds.
+Evaluate the **75th percentile** separately for each metric and device segment. Keep missing field data distinct from a passing result.
 
 ---
 

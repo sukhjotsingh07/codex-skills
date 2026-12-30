@@ -18,7 +18,7 @@ Translate the requested promotion into eligibility, threshold basis, included it
 
 Trace the customer's existing selection, required additions, reward, cost and action destination before editing. Share offer behavior across relevant entry points. For Ikahi collection offers, keep the shopper on the collection screen and preserve their scroll position. Keep direct checkout separate from cart mutations.
 
-Follow current campaign rules. Keep cream rewards separate from paid lotion eligibility. Distinguish paid and gift units of the same variant. Count existing items once, include completed groups in progress and prioritize missing mandatory gifts over a new upsell. When gifts are required, handle removal, replacement and reduced eligibility before checkout. Do not introduce a skip action.
+Follow current campaign rules. For the cream-with-lotion offer, exclude reward units from the paid lotion count. Distinguish paid and gift units of the same variant. Count existing items once, include completed groups in progress and prioritize missing mandatory gifts over a new upsell. When gifts are required, handle removal, replacement and reduced eligibility before checkout. Keep mandatory gifts distinct from optional rewards when deciding whether to offer a skip action.
 
 Show one prominent total with supporting arithmetic in price details. Clearly identify an offer estimate when it differs from the Shopify subtotal. Distinguish merchandise value from savings and verify the source of comparison prices. A badge or simulated handoff cannot confirm a checkout discount.
 

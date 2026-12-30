@@ -80,10 +80,11 @@ Sitemap: https://example.com/sitemap.xml
 <!-- Self-referencing canonical (recommended) -->
 <link rel="canonical" href="https://example.com/current-page">
 
-<!-- For paginated content -->
-<link rel="canonical" href="https://example.com/products">
-<!-- Or use rel="prev" / rel="next" for explicit pagination -->
+<!-- Distinct page 2 of a listing -->
+<link rel="canonical" href="https://example.com/products?page=2">
 ```
+
+For [paginated listings](https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading), follow a crawlable link to page two and verify its distinct items and self-referencing canonical. Evaluate duplicate sort orders separately.
 
 ### XML sitemap
 
@@ -126,8 +127,7 @@ https://example.com/products/item/category/subcategory/blue-widget-2024-sale-dis
 
 **URL guidelines:**
 - Use hyphens, not underscores
-- Lowercase only
-- Keep short (< 75 characters)
+- Prefer concise lowercase slugs for new pages. Preserve existing paths unless a migration includes redirects and updated links.
 - Include target keywords naturally
 - Avoid parameters when possible
 - Use HTTPS always
