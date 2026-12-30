@@ -1,0 +1,4 @@
+interface:
+  display_name: "Liquid Glass Design"
+  short_description: "Build and review frosted surfaces, lenses and motion"
+  default_prompt: "Use $liquid-glass-design to match the glass surfaces and interactions in this interface and verify them across viewports."
