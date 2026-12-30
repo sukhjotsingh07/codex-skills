@@ -1,8 +1,8 @@
-# Kekka Codex skills
+# Codex Skills
 
 On Windows with Git installed, clone this private repository into a permanent folder.
 
-    git clone https://github.com/sukhjotsingh07/kekka-codex-skills.git
+    git clone https://github.com/sukhjotsingh07/codex-skills.git
 
 Double-click Install.cmd to link the skills into your home .agents/skills directory. Restart Codex. Existing identical directories are backed up alongside skills. Different copies stop installation. Keep the clone in place. For a ZIP installation extract first. ZIP installs are offline only.
 
