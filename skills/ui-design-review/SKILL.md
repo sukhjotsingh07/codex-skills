@@ -14,3 +14,9 @@ For a live preview, compare narrow mobile, tablet and desktop layouts. Resize ac
 Lead with the most consequential issue. Give the screen or state, visible evidence, effect on the user, smallest useful change and a way to retest. Separate optional polish. Keep critique-only requests read-only.
 
 When reviewing a form or drawer, follow a keyboard user from the opener through validation and dismissal. Check whether focus remains visible, errors identify the affected field and closing returns focus to a sensible control. A screenshot alone cannot confirm these behaviors.
+
+## Responsive review
+
+Start with the reported viewport and content. Sweep width continuously where possible, then inspect just below, at and above the first layout change. Compare the same component in a narrow drawer and a full page. Check for clipped focus rings, jumping controls and unintended horizontal scroll. Distinguish intentional scrollable rails from page overflow.
+
+Repeat with enlarged text, delayed fonts and the on-screen keyboard where relevant. For a sticky checkout bar, verify the last item can scroll fully above it and the active input stays visible. Record the failing dimensions, state and actual device or emulation used.
