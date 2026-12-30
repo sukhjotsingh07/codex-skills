@@ -19,4 +19,8 @@ For an add button, map idle, pressed, pending, confirmed and failed states. Give
 
 For a theme match, compare the reference and edited control at the same viewport, zoom and state. Inspect the complete sticky area with the longest selection. Check that the test harness allows theme fonts, icons and styles. Verify the rendered font and visible icon, then compare two distinct animation frames with motion enabled. A CSS animation name alone cannot prove the effect is visible. If assets fail, report the missing evidence.
 
+For iterative visual corrections, identify the exact layer in the screenshot. Isolate the artwork, shadow, border and background one at a time before editing. Keep icon effects inside their original bounds unless the user asks for a wider effect. Save a small reversible diff per iteration so a revert can restore just the last change.
+
+For animated overlays, check contrast at actual display size on the real background. Compare quiet and dense frames for text obstruction, clipped edges and visible seams at the loop boundary. Keep decoration out of hit testing and the accessibility tree. If a preview only confirms markup or CSS delivery, leave visual acceptance explicitly open.
+
 Use the existing motion scale. Prefer opacity and transforms on non-layout elements. Test rapid open-close-open, touch without hover, keyboard activation and reduced motion. Keep the final state legible without movement. A sticky action must leave room for the final product and any open selector.
