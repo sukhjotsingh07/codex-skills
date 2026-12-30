@@ -1,0 +1,16 @@
+import {compare} from './compare.mjs';
+import assert from 'node:assert/strict';
+const line = {id:'A',role:'paid',qty:2,unit:5000};
+const a = {currency:'INR',lines:[line],discount:1000,total:9000};
+const one = {...line,qty:1};
+const fails = patch => compare([{expected:a,observed:{...a,...patch}}]).length > 0;
+assert(!fails({lines:[one,one]}));
+assert(fails({discount:0,total:10000}));
+assert(fails({lines:[one,{...one,role:'gift'}]}));
+assert(fails({lines:[line,one],total:14000}));
+assert(fails({currency:'USD'}));
+assert(fails({total:9001}));
+assert(fails({lines:[{...line,option:'subscription'}]}));
+assert(fails({lines:[{...line,id:'B'}]}));
+assert.throws(()=>compare([]));
+console.log('9 synthetic checks passed');
