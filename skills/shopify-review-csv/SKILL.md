@@ -1,6 +1,7 @@
 ---
 name: shopify-review-csv
 description: Prepare, clean, merge or validate product review CSVs for Shopify review apps, including product mapping and duplicate checks.
+---
 
 # Review imports
 

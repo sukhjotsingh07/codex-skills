@@ -38,3 +38,5 @@ Check rendered screens as a shopper on a short mobile viewport such as 360 x 640
 For changed bundle flows, exercise relevant boundaries. For a four-item offer consider 1, 2, 3, 4, 5 and repeated groups. Check repeated scents, mixed campaigns, partial selection, removal, back, reopen and double taps. Verify item identities and quantities in the resulting cart or checkout payload. Include an unaffected product. Distinguish visual checks, simulated handoff and verified checkout results.
 
 For performance changes, compare the same preview, viewport and cache conditions. Check hidden media downloads and verify deferred content works when revealed.
+
+For a responsive audit, use available browser automation to repeat the same shopper journey at mobile, tablet and desktop sizes, for example 360 x 640, 768 x 1024 and 1440 x 900. Record actual viewport dimensions. Check horizontal overflow and whether the primary action is obscured. Inspect screenshots before calling an automated warning a defect. Mark unavailable sizes as untested.

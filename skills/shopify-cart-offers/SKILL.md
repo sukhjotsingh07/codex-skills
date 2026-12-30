@@ -21,3 +21,5 @@ Trace the customer's existing selection, required additions, reward, cost and ac
 Follow current campaign rules. Keep cream rewards separate from paid lotion eligibility. Distinguish paid and gift units of the same variant. Count existing items once, include completed groups in progress and prioritize missing mandatory gifts over a new upsell. When gifts are required, handle removal, replacement and reduced eligibility before checkout. Do not introduce a skip action.
 
 Show one prominent total with supporting arithmetic in price details. Clearly identify an offer estimate when it differs from the Shopify subtotal. Distinguish merchandise value from savings and verify the source of comparison prices. A badge or simulated handoff cannot confirm a checkout discount.
+
+When promotions overlap, derive expected totals for each alone and together from the configured stacking rules. Test both application orders and remove one qualifying item. Compare line allocations, final total and progress messaging across surfaces. If stacking rules are unavailable, report the uncertainty instead of assuming discounts combine.

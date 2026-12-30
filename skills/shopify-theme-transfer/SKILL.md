@@ -1,6 +1,7 @@
 ---
 name: shopify-theme-transfer
 description: Prepare Shopify CLI pull or push commands, compare theme copies, or transfer selected theme files between local folders and Shopify themes.
+---
 
 # Shopify theme transfers
 

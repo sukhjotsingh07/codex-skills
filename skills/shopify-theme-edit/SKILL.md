@@ -22,3 +22,5 @@ Translate a reference into the customer decision, visual hierarchy and interacti
 For Ikahi offers, start with a compact benefit headline and a short sentence explaining what to add. Compare the current choice and offer in two aligned, fully tappable cards. Keep quantities, prices and actions on matching baselines. Give the offer one strong red action and the single-item path a clear secondary action. Use a savings line only when it adds information. Avoid duplicate labels, repeated prices and redundant confirmation screens.
 
 Prefer compact centered desktop dialogs and content-sized mobile sheets unless the user requests inline placement. Keep checkout visible while cart items scroll. In a fragrance picker, show segmented progress, allow repeated picks in one opening and place a circular remove icon on the photo border with a generous tap target.
+
+For a shared component, identify at least one other caller before editing. Compare the same state before and after on both callers. For floating timers or badges, check the longest label against the heading at the narrowest supported width and after section reload.

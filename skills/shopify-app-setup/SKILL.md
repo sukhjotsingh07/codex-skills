@@ -11,3 +11,5 @@ Identify the app and its active development or deployed configuration. For multi
 - Distinguish embedded launches from standalone browser redirects. Use the project's existing Shopify SDK for session handling. Keep store-specific sessions separate and secret values server-side.
 - For webhooks, verify the requested event is supported for the project's API version using current official documentation. Distinguish an event about theme metadata from a change to an individual file. Trace the subscribed destination through to the handler and use the established SDK verification flow.
 - Test the connection and a scoped read when available. Report which stages succeeded, including callback, session and data access. Treat deployment, changes to installed permissions and live event subscriptions as actions requiring user authorization.
+
+Isolate the first failed stage using sanitized browser and server evidence. If the callback never reaches the server, check routing and tunnel configuration. If the callback succeeds but reads fail, inspect session persistence, selected shop and granted scopes before recommending a reinstall. Retest with a fresh launch.
