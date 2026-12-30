@@ -14,3 +14,5 @@ Identify the shopper's intended purchase and the entry page. Choose one ordinary
 5. Prioritize blocked purchases and incorrect charges first. For conversion ideas, state the observed friction, proposed change, success measure and a guardrail such as checkout errors. Label projected improvements as hypotheses. Never publish experiments or add tracking without authorization.
 
 Deliver a short table with step, device, observed result, evidence and status. Mark unavailable states untested. For fixes rerun the failing journey and control under the same conditions.
+
+With a delayed cart write, try checkout while a quantity change or removal is pending. Include a removed row whose control is no longer visible. Verify checkout waits for confirmed state or reconciles it before proceeding. Reject the write and check recovery before retrying checkout.

@@ -22,3 +22,5 @@ Retry only transient failures when replay is safe. Honor provider retry delays w
 ## Verification
 
 Choose relevant cases from success, empty result, permission failure, rate limit, malformed body, timeout after write, stale response and partial data. Mock delays and record attempt counts. Assert visible recovery and final state. Separate fixture evidence from a live read. Never infer a successful write solely from an optimistic screen.
+
+For downloads, keep the deadline active until the response body finishes or fails. Clear the timer in finally. Test immediate headers with a delayed body and a normal fast response. Confirm a timeout cannot be reported as a successful download.
