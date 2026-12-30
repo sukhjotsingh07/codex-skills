@@ -17,4 +17,6 @@ For a premium redesign, choose one brand-specific detail to carry through the jo
 
 For an add button, map idle, pressed, pending, confirmed and failed states. Give immediate press feedback, reserve space for the label and announce the result once. Confirm success from the actual cart response. If a drawer opens, move focus inside and restore it on close. Cancel stale timers on repeated actions. Business state must settle even if animation is interrupted or disabled.
 
+For a theme match, compare the reference and edited control at the same viewport, zoom and state. Inspect the complete sticky area with the longest selection. Check that the test harness allows theme fonts, icons and styles. Verify the rendered font and visible icon, then compare two distinct animation frames with motion enabled. A CSS animation name alone cannot prove the effect is visible. If assets fail, report the missing evidence.
+
 Use the existing motion scale. Prefer opacity and transforms on non-layout elements. Test rapid open-close-open, touch without hover, keyboard activation and reduced motion. Keep the final state legible without movement. A sticky action must leave room for the final product and any open selector.
