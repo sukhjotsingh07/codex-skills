@@ -12,3 +12,5 @@ Follow the reading order from heading to action. Inspect alignment, spacing, wra
 For a live preview, compare narrow mobile, tablet and desktop layouts. Resize across the first failing breakpoint to isolate the collision. For example, a countdown may cover the title only while both share a row. Check available width before suggesting a smaller font.
 
 Lead with the most consequential issue. Give the screen or state, visible evidence, effect on the user, smallest useful change and a way to retest. Separate optional polish. Keep critique-only requests read-only.
+
+When reviewing a form or drawer, follow a keyboard user from the opener through validation and dismissal. Check whether focus remains visible, errors identify the affected field and closing returns focus to a sensible control. A screenshot alone cannot confirm these behaviors.

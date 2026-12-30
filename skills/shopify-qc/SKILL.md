@@ -40,3 +40,5 @@ For changed bundle flows, exercise relevant boundaries. For a four-item offer co
 For performance changes, compare the same preview, viewport and cache conditions. Check hidden media downloads and verify deferred content works when revealed.
 
 For a responsive audit, use available browser automation to repeat the same shopper journey at mobile, tablet and desktop sizes, for example 360 x 640, 768 x 1024 and 1440 x 900. Record actual viewport dimensions. Check horizontal overflow and whether the primary action is obscured. Inspect screenshots before calling an automated warning a defect. Mark unavailable sizes as untested.
+
+For a storefront quality audit, record the landing URL without sensitive parameters, template, selected variant, cart state and device conditions. Compare the same journey after a fix. If a lab score improves but the original task still fails, keep the defect open. Separate lab measurements from real-user data.
