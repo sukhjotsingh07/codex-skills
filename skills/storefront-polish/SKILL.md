@@ -11,6 +11,8 @@ Build a representative row before applying it across the collection. Pair the sh
 
 Review the same sequence on a narrow phone and a wide screen. Capture before and after at the same scroll position when possible. Check focus, large text, long currency strings and a delayed image. Inspect the handoff between surfaces for changes in selected item, price or wording. Report any state that could not be rendered.
 
+When comparing designs, keep the same viewport, content and selection. Show both states of interactive controls and save a clickable preview and image in the working folder unless another destination is specified. Keep previews separate from deployable files. For a sliding pack selector, check the start, midpoint and end in both directions. Prices and selection must update immediately even with reduced motion.
+
 ## Visual hierarchy and micro-interactions
 
 For a premium redesign, choose one brand-specific detail to carry through the journey, such as editorial typography or a consistent product crop. Use spacing to group the price with its qualifier and separate competing choices. Compare the screen at thumbnail size to check what stands out first. Keep secondary actions easy to find.

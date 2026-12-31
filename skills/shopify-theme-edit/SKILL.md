@@ -23,6 +23,8 @@ Resolve the store, local theme copy, and affected page or template before editin
 
 Translate a reference into the customer decision, visual hierarchy and interaction states. Preserve the store's typography, colors, radii and photography. Apply later user corrections over the original reference. Keep approved details intact during focused edits.
 
+For Get Kekka Raze pack offers, preserve the light grey selector with a sliding white selection. When an optional add-on moves into a Buy Now popup, use the product photo and a plain-language paid and free quantity breakdown. Show the pack price, extra charge and combined total above the primary action. Reuse the animated Buy Now styling. Give Skip offer its own outlined button with the original total. Keep this treatment scoped to that offer.
+
 For Ikahi offers, start with a compact benefit headline and a short sentence explaining what to add. Compare the current choice and offer in two aligned, fully tappable cards. Keep quantities, prices and actions on matching baselines. Give the offer one strong red action and the single-item path a clear secondary action. Use a savings line only when it adds information. Avoid duplicate labels, repeated prices and redundant confirmation screens.
 
 For those Ikahi offers, prefer compact centered desktop dialogs and content-sized mobile sheets unless the user requests inline placement. Keep checkout visible while cart items scroll. In a fragrance picker, show segmented progress, allow repeated picks in one opening and place a circular remove icon on the photo border with a generous tap target.
