@@ -1,6 +1,6 @@
 ---
 name: ui-design-review
-description: Review a screen, screenshot or working UI for visual hierarchy, responsive layout, readability and interaction states. Use for design critique or comparison with a reference.
+description: Review a screen, screenshot or working UI for visual hierarchy, responsive layout, readability and interaction states. Use during frontend implementation, design critique or comparison with a reference.
 ---
 
 # UI design review
@@ -14,6 +14,12 @@ For a live preview, compare narrow mobile, tablet and desktop layouts. Resize ac
 Lead with the most consequential issue. Give the screen or state, visible evidence, effect on the user, smallest useful change and a way to retest. Separate optional polish. Keep critique-only requests read-only.
 
 When reviewing a form or drawer, follow a keyboard user from the opener through validation and dismissal. Check whether focus remains visible, errors identify the affected field and closing returns focus to a sensible control. A screenshot alone cannot confirm these behaviors.
+
+## During implementation
+
+Choose a clear first focal point and reading order from the user's task and existing brand. Compare the rendered screen with its reference or a neighboring screen. Inspect typography, grouping, image crop, whitespace and action prominence at actual size. If competing elements distract from the main task, refine them and inspect the same state again.
+
+Test the primary interaction with realistic content. Inspect the resulting error and recovery states where applicable. Check both page overflow and component bounds. A flex child can shrink despite a declared width, and clipped content can disappear without a page scrollbar. Reproduce the issue before changing constraints, then recheck the failing width and an unaffected layout. A sample fixture verifies only the fixture.
 
 ## Responsive review
 
