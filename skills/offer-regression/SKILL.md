@@ -12,3 +12,5 @@ For each threshold exercise one below, exactly at and one above, then decrease q
 Use [the local comparison guide](cases.md) for deterministic expected versus observed cart snapshots. Keep fixtures synthetic or sanitized outside the published skill. Never construct observed values by copying expectations. For live checks compare the offer message, drawer, cart and checkout separately using authorized preview evidence. Stop before live payment or order submission.
 
 Report the first divergent surface, expected and actual values and retest status. Separate a passing fixture from a verified checkout result.
+
+For overlapping campaigns or mixed paid and gift lines, supply lineDiscount on every row of both snapshots using [the allocation format](cases.md). Verify the distribution even when the grand total matches. If only totals are available, label allocation unverified.

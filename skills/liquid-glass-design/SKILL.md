@@ -39,3 +39,17 @@ Check mobile and desktop where supported. Compare resting, mid-transition and se
 If scrolling stutters, profile repaint area and simultaneous blur layers. Limit filtered regions, batch geometry reads before writes and stop idle animation loops. With reduced motion, skip elastic movement and keep final states usable without waiting for animation events.
 
 Report the surfaces and viewports actually observed, any fallback tested and remaining gaps. Mark visual fidelity unverified when only markup or styles could be inspected.
+
+## Material presets and device checks
+
+Use these starting points only when no approved material exists. Define shared component variables for fill, blur and rim. Adapt the fill color and verify it over actual content.
+
+| Preset | Starting fill opacity | Blur | Use |
+| --- | --- | --- | --- |
+| Subtle | 90% | 6px | dense controls or lower-cost mode |
+| Medium | 78% | 12px | sticky navigation |
+| Strong | 70% | 18px | one isolated hero lens |
+
+Start opaque. Enhance only when the relevant backdrop filter is supported. With reduced transparency requested or forced colors active, remove displacement and blur, use opaque surfaces and keep borders and focus visible. Handle reduced motion independently. On slow devices remove continuous distortion first, then shrink the filtered area or use the opaque base. Recheck scroll and tap response.
+
+Test physical iPhone Safari and Android Chrome when available. Scroll across contrasting content, collapse browser chrome, rotate and reopen the drawer. Verify safe-area padding, edge clipping, nested controls and contrast. Label emulation separately. Use the [local contrast check](../ui-design-review/SKILL.md) on foreground and composited background samples from the lowest-contrast states.

@@ -12,4 +12,6 @@ Search for likely files first. Read focused ranges, reuse current observations a
 
 Keep exact commands, necessary warnings, permissions, uncertainty and requested deliverables intact. Never skip validation to shorten a reply. Avoid savings claims without comparable measurements. Return to normal detail when requested.
 
+In large repos, start with tracked filenames and targeted symbol searches. Limit the first results to the active package, excluding generated bundles and dependency trees unless relevant. Follow imports and callers across package boundaries when shared behavior is at stake. Keep a short map of paths and findings for this task. After edits, refresh changed ranges and stale assumptions. Retain full local test logs when needed and summarize failures without losing the exit code.
+
 Inspired by [upstream guidance](https://github.com/JuliusBrussee/caveman/tree/95227c7c981aa64e97c2398cb3d704e2612fe4b7/skills/caveman). Local adaptation. See LICENSE.

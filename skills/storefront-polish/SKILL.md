@@ -24,3 +24,7 @@ For iterative visual corrections, identify the exact layer in the screenshot. Is
 For animated overlays, check contrast at actual display size on the real background. Compare quiet and dense frames for text obstruction, clipped edges and visible seams at the loop boundary. Keep decoration out of hit testing and the accessibility tree. If a preview only confirms markup or CSS delivery, leave visual acceptance explicitly open.
 
 Use the existing motion scale. Prefer opacity and transforms on non-layout elements. Test rapid open-close-open, touch without hover, keyboard activation and reduced motion. Keep the final state legible without movement. A sticky action must leave room for the final product and any open selector.
+
+## Reusable component styling
+
+Map existing type, spacing, radius, border, elevation and motion values to semantic roles before adding tokens. Prefer a shared component rule with scoped variants for density or emphasis. Keep approved merchant values as inputs. Test the same action in a card, drawer and sticky bar with long copy, keyboard focus and a pending state. If only one placement differs, override that placement without changing the shared baseline.

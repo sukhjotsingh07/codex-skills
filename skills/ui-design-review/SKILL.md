@@ -20,3 +20,11 @@ When reviewing a form or drawer, follow a keyboard user from the opener through 
 Start with the reported viewport and content. Sweep width continuously where possible, then inspect just below, at and above the first layout change. Compare the same component in a narrow drawer and a full page. Check for clipped focus rings, jumping controls and unintended horizontal scroll. Distinguish intentional scrollable rails from page overflow.
 
 Repeat with enlarged text, delayed fonts and the on-screen keyboard where relevant. For a sticky checkout bar, verify the last item can scroll fully above it and the active input stays visible. Record the failing dimensions, state and actual device or emulation used.
+
+## Reproducible visual checks
+
+Use Python 3 with Pillow for [visual_check.py](visual_check.py). Run locally from this skill folder. Keep screenshots out of the skills repo. Match viewport, pixel ratio, zoom, fonts, scroll, fixture data and animation state. Freeze clocks or isolate dynamic content in the test fixture. Capture unchanged controls as well as the intended edit.
+
+- Run `python visual_check.py diff before.png after.png --threshold 8` on opaque screenshots. The threshold is the maximum ignored channel difference from 0 to 255. Output gives changed pixels, percentage and bounding box in image pixels with exclusive right and bottom edges. Inspect changed regions visually. A difference can be intentional.
+- Run `python visual_check.py contrast "#222222" "#ffffff" --minimum 4.5` for opaque sRGB samples. Use the applicable threshold for the element. Sample solid text interiors and the background behind them with text temporarily hidden. For glass, repeat over bright, dark and busy content. One pair cannot establish page-wide accessibility.
+- Exit 0 means identical within tolerance or ratio met, 1 means changed pixels or insufficient contrast, 2 means invalid input. Never silently resize mismatched screenshots.

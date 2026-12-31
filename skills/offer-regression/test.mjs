@@ -13,4 +13,16 @@ assert(fails({total:9001}));
 assert(fails({lines:[{...line,option:'subscription'}]}));
 assert(fails({lines:[{...line,id:'B'}]}));
 assert.throws(()=>compare([]));
-console.log('9 synthetic checks passed');
+const A = {...one, lineDiscount: 800};
+const B = {...one, id:'B', lineDiscount: 200};
+const allocation = lines => compare([{expected:{...a,lines:[A,B]},observed:{...a,lines}}]);
+assert.deepEqual(allocation([B,A]), []);
+assert.equal(allocation([{...A,lineDiscount:200},{...B,lineDiscount:800}]).length, 2);
+assert(allocation([one,B]).length);
+assert(allocation([one,{...one,id:'B'}]).length);
+assert(allocation([A,{...B,lineDiscount:100}]).length);
+assert(allocation([A,{...B,lineDiscount:-1}]).length);
+assert(allocation([A,{...B,lineDiscount:5100}]).length);
+assert.deepEqual(compare([{expected:{...a,lines:[{...line,lineDiscount:1000}]},
+  observed:{...a,lines:[A,{...A,lineDiscount:200}]}}]), []);
+console.log('17 synthetic checks passed');
